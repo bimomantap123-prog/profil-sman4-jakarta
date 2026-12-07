@@ -1,0 +1,512 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  color: #1f2937;
+  background-color: #ffffff;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* Spanduk */
+.spanduk-profil {
+  position: relative;
+  min-height: 225px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 54px 20px;
+  color: #ffffff;
+  background-color: #16429b;
+  background-image:
+    linear-gradient(180deg, rgba(22, 66, 155, 0.85) 0%, rgba(15, 48, 118, 0.92) 100%),
+    url("https://www.sman4-jakarta.sch.id/wp-content/themes/adityadwirahmadi/assets/img/bg/profil.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.isi-spanduk h1 {
+  font-size: 2.08rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.jalur-halaman {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.jalur-halaman a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.jalur-halaman a:hover {
+  text-decoration: underline;
+}
+
+/* Tata Letak Utama */
+.wadah-profil {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 38px 20px 64px;
+}
+
+.tata-profil {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+/* Menu Samping */
+.bilah-samping-profil {
+  position: sticky;
+  top: 22px;
+  z-index: 10;
+}
+
+.menu-profil {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.035);
+}
+
+.item-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 0.96rem;
+  font-weight: 500;
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+}
+
+.item-menu:last-child {
+  border-bottom: none;
+}
+
+.item-menu:hover,
+.item-menu.aktif {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  padding-left: 22px;
+}
+
+.kiri-menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ikon-menu {
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+
+.panah-menu {
+  color: #9ca3af;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+/* Bagian Konten */
+.konten-profil {
+  min-width: 0;
+}
+
+.bagian-profil {
+  margin-bottom: 46px;
+  scroll-margin-top: 22px;
+}
+
+.bagian-profil:last-child {
+  margin-bottom: 0;
+}
+
+.label-bagian {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #1b58b0;
+  margin-bottom: 4px;
+}
+
+.bagian-profil h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+/* Tabel Identitas: garis horizontal saja */
+.tabel-identitas {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.tabel-identitas th,
+.tabel-identitas td {
+  border: none;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 13px 16px;
+  text-align: left;
+  vertical-align: middle;
+  background-color: transparent;
+}
+
+.tabel-identitas tbody tr:last-child th,
+.tabel-identitas tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabel-identitas th {
+  width: 40%;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.tabel-identitas td {
+  font-weight: 400;
+  color: #334155;
+}
+
+.tabel-identitas tbody tr:hover th,
+.tabel-identitas tbody tr:hover td {
+  background-color: #f8fafc;
+  color: #1e3a8a;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Tab & Kotak Sejarah */
+.tab-sejarah {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.tombol-tahun {
+  background: linear-gradient(135deg, #041e42 0%, #0a336e 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 6px 18px;
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tombol-tahun:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.tombol-tahun.aktif {
+  opacity: 1;
+  box-shadow: 0 3px 10px rgba(4, 30, 66, 0.24);
+}
+
+.kotak-sejarah {
+  background-color: #f6f9fc;
+  border-left: 4px solid #041e42;
+  border-radius: 8px;
+  padding: 20px 22px;
+}
+
+.lencana-tahun-isi {
+  display: inline-block;
+  background: linear-gradient(135deg, #041e42 0%, #0a336e 100%);
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.isi-sejarah p {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: #374151;
+}
+
+/* Visi dan Misi */
+.item-vm {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.item-vm:last-child {
+  margin-bottom: 0;
+}
+
+.ikon-vm {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid #d1d5db;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  color: #374151;
+  flex-shrink: 0;
+}
+
+.teks-vm h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.teks-vm p {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.daftar-misi {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.daftar-misi li {
+  position: relative;
+  padding-left: 24px;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #374151;
+}
+
+.daftar-misi li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #16a34a;
+  font-size: 0.9rem;
+}
+
+/* Struktur Organisasi */
+.wadah-bagan {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px;
+  background-color: #ffffff;
+}
+
+.wadah-bagan img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Animasi scroll halus sekali saja */
+@keyframes geserMasukSekali {
+  0% {
+    transform: translateY(12px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.animasi-gulir.muncul-sekali {
+  animation: geserMasukSekali 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animasi-item-gulir.muncul-sekali {
+  animation: geserMasukSekali 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Media Query Segala Ukuran Device */
+@media (min-width: 1400px) {
+  .wadah-profil {
+    max-width: 1220px;
+  }
+
+  .spanduk-profil {
+    min-height: 255px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .wadah-profil {
+    padding: 32px 18px 56px;
+  }
+
+  .tata-profil {
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 820px) {
+  .spanduk-profil {
+    min-height: 190px;
+    padding: 42px 16px;
+  }
+
+  .isi-spanduk h1 {
+    font-size: 1.8rem;
+  }
+
+  .tata-profil {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .bilah-samping-profil {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .spanduk-profil {
+    min-height: 170px;
+    padding: 36px 14px;
+  }
+
+  .isi-spanduk h1 {
+    font-size: 1.6rem;
+  }
+
+  .jalur-halaman {
+    font-size: 0.88rem;
+  }
+
+  .wadah-profil {
+    padding: 24px 14px 44px;
+  }
+
+  .bagian-profil {
+    margin-bottom: 34px;
+    scroll-margin-top: 16px;
+  }
+
+  .bagian-profil h2 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+  }
+
+  .tabel-identitas {
+    font-size: 0.88rem;
+  }
+
+  .tabel-identitas th,
+  .tabel-identitas td {
+    padding: 11px 10px;
+  }
+
+  .tabel-identitas th {
+    width: 42%;
+  }
+
+  .tombol-tahun {
+    padding: 6px 15px;
+    font-size: 0.95rem;
+  }
+
+  .kotak-sejarah {
+    padding: 16px;
+  }
+
+  .isi-sejarah p,
+  .teks-vm p,
+  .daftar-misi li {
+    font-size: 0.9rem;
+    line-height: 1.65;
+  }
+
+  .item-vm {
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .ikon-vm {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+
+  .teks-vm h3 {
+    font-size: 1rem;
+  }
+
+  .wadah-bagan {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .spanduk-profil {
+    min-height: 155px;
+    padding: 30px 12px;
+  }
+
+  .isi-spanduk h1 {
+    font-size: 1.45rem;
+  }
+
+  .item-menu {
+    padding: 12px 14px;
+    font-size: 0.9rem;
+  }
+
+  .tabel-identitas {
+    font-size: 0.82rem;
+  }
+
+  .tabel-identitas th,
+  .tabel-identitas td {
+    padding: 10px 8px;
+  }
+
+  .kotak-sejarah {
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animasi-gulir.muncul-sekali,
+  .animasi-item-gulir.muncul-sekali {
+    animation: none !important;
+  }
+}
